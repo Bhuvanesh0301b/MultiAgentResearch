@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "python",
+      "args": ["D:/MultiAgentResearch/mcp_servers/filesystem_server.py"],
+      "description": "Handles reading and writing research documents"
+    },
+    "search": {
+      "command": "python",
+      "args": ["D:/MultiAgentResearch/mcp_servers/search_server.py"],
+      "description": "Handles web search using Tavily"
+    }
+  }
+}
